@@ -1,3 +1,5 @@
+## interface code
+
 public interface Animal{
    
    public void eat();
@@ -11,15 +13,12 @@ public class Mammal implements Animal{
      @Override
      public void eat(){
       System.out.println("Mammal eats");
-   
-
-}
+   }
 
      @Override
    public void travel(){
       System.out.println("Mammal travels");
    } 
-
 
    public int noOfLegs(){
       return 0;
@@ -31,4 +30,3 @@ public class Mammal implements Animal{
       m.travel();
    }
 } 
-
